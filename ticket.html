@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biglietto QR - Missione Compleanno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="ticket.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="ticket.js" defer></script>
+  </head>
+  <body>
+    <main class="ticket-wrap">
+      <section class="ticket-card">
+        <p class="line">Per la mia Comandante preferita</p>
+        <h1>Pronta al decollo?</h1>
+        <p class="line">
+          Scansiona il QR e scegli il tuo simulatore regalo.
+        </p>
+        <div id="qr-code" class="qr"></div>
+        <p class="url" id="target-url"></p>
+      </section>
+    </main>
+  </body>
+</html>

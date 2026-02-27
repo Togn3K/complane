@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Una missione di compleanno con due esperienze di simulazione di linea tra cui scegliere."
+    />
+    <title>Missione Compleanno: scegli il tuo decollo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky-decor" aria-hidden="true">
+      <img class="plane plane-a" src="assets/airliner-lavender.svg" alt="" />
+      <img class="plane plane-b" src="assets/airliner-rose.svg" alt="" />
+      <img class="plane plane-c" src="assets/airliner-lavender.svg" alt="" />
+      <img class="plane plane-d" src="assets/airliner-rose.svg" alt="" />
+      <img class="plane plane-e" src="assets/airliner-lavender.svg" alt="" />
+      <img class="plane plane-f" src="assets/airliner-rose.svg" alt="" />
+      <img class="plane plane-g" src="assets/airliner-lavender.svg" alt="" />
+      <svg class="cloud cloud-a" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-b" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-c" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-d" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-e" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-f" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-g" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-h" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-i" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+      <svg class="cloud cloud-j" viewBox="0 0 220 80" role="presentation">
+        <path d="M30 60h135a30 30 0 0 0 3-60 43 43 0 0 0-81 9A35 35 0 0 0 30 60z" />
+      </svg>
+    </div>
+
+    <main class="container">
+      <header class="hero reveal">
+        <p class="badge">
+          Operazione sorpresa di compleanno per
+          <span>Veronica</span>
+        </p>
+        <h1>
+          Buon compleanno
+          <span>Veronica</span>
+        </h1>
+        <p class="hero-copy">
+          Questo e un regalo:
+          <span class="hero-highlight">
+            FlightRadar ha notato la tua dedizione nel monitorare i voli e ha
+            lanciato una segnalazione premio. In onore delle ore passate
+            sull'app, qui trovi due esperienze reali da cockpit tra cui
+            scegliere.
+          </span>
+        </p>
+        <p class="personal-note">Da Diego, Giorgio, Roberta e Matteo, con molto amore.</p>
+      </header>
+
+      <section class="offers" id="offers" aria-label="Alternative regalo"></section>
+
+      <section class="compare reveal" aria-labelledby="compare-title">
+        <h2 id="compare-title">Confronto rapido prima del rullaggio</h2>
+        <div class="compare-grid" id="compare-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="mission reveal" aria-labelledby="mission-title">
+        <h2 id="mission-title">Mission briefing della giornata</h2>
+        <ol>
+          <li>Si sceglie il cockpit.</li>
+          <li>Si decolla con un istruttore vero.</li>
+          <li>Si atterra con stile (e probabilmente una valanga di foto).</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <p>
+        Contenuti basati su sito ufficiale DastyFlySim e informazioni ricevute via
+        email da Aviomar Flight Academy.
+      </p>
+      <p>Icone aereo sfondo: Bootstrap Icons (MIT).</p>
+      <p class="credits" id="photo-credits"></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
