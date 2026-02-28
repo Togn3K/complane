@@ -117,6 +117,10 @@ body {
   box-shadow: 0 12px 36px rgba(93, 75, 136, 0.11);
 }
 
+.compare {
+  overflow-x: auto;
+}
+
 .compare h2,
 .mission h2,
 .offer-card h3 {
@@ -129,6 +133,7 @@ body {
   display: grid;
   grid-template-columns: minmax(148px, 0.8fr) 1fr 1fr;
   gap: 0.65rem;
+  min-width: 700px;
 }
 
 .compare-grid p {
@@ -297,20 +302,23 @@ body {
   width: 98px;
   height: auto;
   opacity: 0.34;
+  --plane-angle: 90deg;
   filter: drop-shadow(0 6px 12px rgba(58, 39, 94, 0.12));
 }
 
 .plane-a {
   top: 8%;
   left: -12%;
-  animation: plane-move-a 34s linear infinite;
+  --plane-angle: 90deg;
+  animation: plane-move-right 34s linear infinite;
 }
 
 .plane-b {
   top: 74%;
-  right: -12%;
+  left: -22%;
   width: 84px;
-  animation: plane-move-b 30s linear infinite;
+  --plane-angle: 94deg;
+  animation: plane-move-right 30s linear infinite;
   animation-delay: -12s;
 }
 
@@ -319,16 +327,18 @@ body {
   left: -14%;
   width: 72px;
   opacity: 0.27;
-  animation: plane-move-a 40s linear infinite;
+  --plane-angle: 88deg;
+  animation: plane-move-right 40s linear infinite;
   animation-delay: -18s;
 }
 
 .plane-d {
   top: 57%;
-  right: -16%;
+  left: -28%;
   width: 66px;
   opacity: 0.25;
-  animation: plane-move-b 37s linear infinite;
+  --plane-angle: 92deg;
+  animation: plane-move-right 37s linear infinite;
   animation-delay: -4s;
 }
 
@@ -337,16 +347,18 @@ body {
   left: -18%;
   width: 60px;
   opacity: 0.22;
-  animation: plane-move-a 52s linear infinite;
+  --plane-angle: 86deg;
+  animation: plane-move-right 52s linear infinite;
   animation-delay: -28s;
 }
 
 .plane-f {
   top: 30%;
-  right: -20%;
+  left: -30%;
   width: 58px;
   opacity: 0.23;
-  animation: plane-move-b 44s linear infinite;
+  --plane-angle: 95deg;
+  animation: plane-move-right 44s linear infinite;
   animation-delay: -21s;
 }
 
@@ -355,13 +367,15 @@ body {
   left: -16%;
   width: 62px;
   opacity: 0.2;
-  animation: plane-move-a 48s linear infinite;
+  --plane-angle: 89deg;
+  animation: plane-move-right 48s linear infinite;
   animation-delay: -35s;
 }
 
 .cloud {
   position: absolute;
-  fill: #fff;
+  height: auto;
+  display: block;
   opacity: 0.44;
 }
 
@@ -462,21 +476,12 @@ body {
   transform: translateY(0);
 }
 
-@keyframes plane-move-a {
+@keyframes plane-move-right {
   from {
-    transform: translateX(0) rotate(28deg);
+    transform: translateX(0) rotate(var(--plane-angle));
   }
   to {
-    transform: translateX(124vw) rotate(28deg);
-  }
-}
-
-@keyframes plane-move-b {
-  from {
-    transform: translateX(0) rotate(-132deg);
-  }
-  to {
-    transform: translateX(-124vw) rotate(-132deg);
+    transform: translateX(132vw) rotate(var(--plane-angle));
   }
 }
 
@@ -501,14 +506,6 @@ body {
 @media (max-width: 930px) {
   .offers {
     grid-template-columns: 1fr;
-  }
-
-  .compare-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .compare-grid p.row-title {
-    margin-top: 0.25rem;
   }
 }
 

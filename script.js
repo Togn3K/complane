@@ -9,7 +9,7 @@ const offers = [
     guidance: "Sessione guidata con briefing iniziale.",
     extras: "Cockpit con movimento realistico e atmosfera da linea vera.",
     giftNotes: "Esperienza in formato voucher regalo dal sito ufficiale.",
-    vibe: "Versione super immersiva: sembra davvero di lasciare il gate.",
+    vibe: "Versione immersiva: sembra davvero di lasciare il gate.",
     highlights: [
       "Cockpit Boeing 737-800NG con movimento.",
       "Decolli, manovre e atterraggi in condizioni meteo diverse.",
